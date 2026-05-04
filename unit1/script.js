@@ -78,3 +78,40 @@
 // age+=1;
 // console.log(age, typeof age);
 
+// let x ;
+// let y ;
+// let z ;
+
+// x = Number(x);
+// y = String(y);
+// z = Boolean(z);
+
+// console.log(x, typeof x);
+// console.log(y, typeof y);
+// console.log(z, typeof z);
+
+// const PI = 3.14;  
+// let radius;
+// let circumfeence;
+// document.getElementById("myButton").onclick = function(){
+//     radius = document.getElementById("myText").value;
+//     radius = Number(radius);
+//     circumference = 2 * PI * radius;
+//     console.log(`the circumference is ${circumference}`);
+//     document.getElementById("myh3").textContent = `the circumference is ${circumference}`;
+// }
+// // radious = window.prompt("enter the radious of cicle");
+document.getElementById("increment").onclick = function(){
+    let count = Number(document.getElementById("counter").textContent);
+    count++;
+    document.getElementById("counter").textContent = count;
+}
+document.getElementById('decrement').onclick = function(){
+    let count = Number(document.getElementById('counter').textContent);
+    count--;
+    document.getElementById('counter').textContent = count;
+}
+document.getElementById('reset').onclick = function(){
+    document.getElementById('counter').textContent = 0;
+}
+
