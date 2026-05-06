@@ -1,4 +1,4 @@
-#counter{
+/* #counter{
     display:block;
     text-align:center;
     font-size: 3cm;
@@ -21,4 +21,22 @@
 .btn:hover{
     background-color: lightblue;
 
+} */
+
+/* .labels{
+    display:block;
+    text-align:center;
+    font-size: 3cm;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
+
+#myButton{
+    display:block;
+    margin: 20px auto;
+    font-size: 1.5cm;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: aliceblue;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+} */
