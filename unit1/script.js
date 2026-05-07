@@ -212,7 +212,7 @@
 //         }
 //         else{
 //             result.textContent = "please select a payment method";
-//         }
+//         
         
         
 //     }
@@ -225,3 +225,46 @@
 // let age = 24;
 // let message = age>=18 ? "you are an adult" : "you are a minor";
 // console.log(message);
+
+// App.jsx
+
+
+// function Child({ name, age }) {
+//   return (
+//     <div>
+//       <h3>Name: {name}</h3>
+//       <h3>Age: {age}</h3>
+//     </div>
+//   );
+// }
+
+// function App() {
+//   const name = "Harry";
+//   const age = 21;
+
+//   return (
+//     <div>
+//       <h2>Parent Component</h2>
+//       <Child name={name} age={age} />
+//     </div>
+//   );
+// }
+
+
+let examScore = 65;
+let examGrade;
+
+switch (true) {
+  case examScore >=85:
+    examGrade ="A";
+    break;
+  case examScore >=75:
+    examGrade ="B";
+    break;
+  case examScore >=65:
+    examGrade ="C";
+    break;
+  case examScore >=55:
+    examGrade ="D";
+}
+console.log(`your grade is ${examGrade}`);
